@@ -51,6 +51,7 @@ nav {
 @media screen and (max-width: 900px) {
     header {
         flex-direction: column;
+        gap: 16px
     }
 
     nav {
@@ -58,22 +59,9 @@ nav {
     }
 }
 
-#title-description h1 {
-font-size: 50px;
-}
-
-#title-description p {
-font-size: 25px;
-}
-
-#explore-button {
-    background: #D67C2B; 
-    padding: 8px 14px;
-    border-radius: 100px;
-    color : #fff ;
-    text-decoration: none;
-}
-
 main {
-    padding: 20px;
+    padding: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
 }

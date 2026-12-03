@@ -1,3 +1,23 @@
 a[href="index.html"] {
     background: #C2A791;
 }
+
+#banner {
+    display: flex;
+}
+
+#banner-description h1 {
+    font-size: 50px;
+}
+
+#banner-description p {
+    font-size: 25px;
+}
+
+#explore-button {
+    background: #D67C2B; 
+    padding: 8px 14px;
+    border-radius: 100px;
+    color : #fff ;
+    text-decoration: none;
+}
