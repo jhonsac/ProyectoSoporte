@@ -45,22 +45,31 @@ a[href="./index.html"] {
     background: #aaa;
 }
 
-.information-container {
-    margin-top: 20px;
+.navegation-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+}
+
+.navegation-items {
+    max-width: 280px;
+    padding: 20px;
+    border-radius: 24px;
+    background: #fff;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+}
+
+.navegation-items img {
+    width: 100%;
+    min-height: 240px;
+}
+
+.navegation-items a {
+    background: #47009C;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 100px;
     display: flex;
     justify-content: center;
-    flex-wrap: wrap;
-    gap: 18px;
-}
-
-.information-items {
-    padding: 18px 26px;
-    border: 1px solid #000;
-    border-radius: 100px;
-    transition: 0.15s;
-}
-
-.information-items:hover {
-    background: #ddd;
-    padding: 18px 46px;
 }
