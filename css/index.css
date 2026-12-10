@@ -3,16 +3,16 @@ a[href="./index.html"] {
 }
 
 .banner {
-    background-image: url("../img/banner2.png");
+    background-image: url("../img/banner.png");
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
 
-    min-height: 580px;
+    min-height: 640px;
 }
 
 .banner .sections-container { /*Luego veré si se cambia en otro lugar*/
-    padding-top: 120px
+    padding-top: 180px
 }
 
 .banner h1 {
@@ -32,7 +32,7 @@ a[href="./index.html"] {
     width: fit-content;
     border-radius: 100px;
     margin-top: 24px;
-    padding: 8px 16px;
+    padding: 12px 16px;
     box-shadow: 2px 3px 10px rgba(0, 0, 0, 0.2);
     display: block;
     background: #fff;
@@ -45,31 +45,90 @@ a[href="./index.html"] {
     background: #aaa;
 }
 
-.navegation-container {
+.banner .info-container {
+    padding: 20px;
+    border: 2px solid #fff;
+    border-radius: 24px;
+    margin-top: 30px;
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    width: fit-content;
+    flex-wrap: wrap;
+}
+
+.info-items {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: 0.18s;
+    padding: 8px;
+    border-radius: 8px;
+    cursor: default;
+}
+
+.info-items:hover {
+    background: #fff;
+}
+
+.info-items:hover span {
+    color: #000;
+}
+
+.info-items-icons {
+    font-size: 30px;
+    color: #fff;
+}
+
+.info-items-description {
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+}
+
+.info-items-description span {
+    display:block;
+    font-weight: bold;
+}
+
+.content .content-container {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     gap: 24px;
+    margin-top:30px;
 }
 
-.navegation-items {
-    max-width: 280px;
-    padding: 20px;
-    border-radius: 24px;
+.content .content-items {
+    max-width: 270px;
+    padding: 15px;
+    border-radius: 12px;
     background: #fff;
-    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+    box-shadow: 2px 4px 4px rgba(0, 0, 0, 0.1);
+    transition: 0.15s;
 }
 
-.navegation-items img {
+.content .content-items img {
     width: 100%;
-    min-height: 240px;
+    height: 180px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 8px;
+    margin-bottom: 18px
 }
 
-.navegation-items a {
-    background: #47009C;
+.content .content-items a {
+    width: fit-content;
+    margin-top: 18px;
+    background: linear-gradient(90deg,#2e0083, #7700ff);
     color: #fff;
     padding: 8px 16px;
     border-radius: 100px;
     display: flex;
     justify-content: center;
+    transition: 0.15s;
+}
+
+.content .content-items a:hover {
+    opacity: 0.8;
 }

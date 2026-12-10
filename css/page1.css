@@ -1,3 +1,18 @@
-a[href="page1.html"] {
-    background: #C2A791;
+a[href="./page1.html"] {
+    font-weight: bold;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.content-1 {
+    padding-top: 90px;
+}
+
+.sections-container {
+    background: #fff;
+    border-radius: 18px;
 }
