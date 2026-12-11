@@ -105,7 +105,6 @@ a[href="./index.html"] {
     border-radius: 12px;
     background: #fff;
     box-shadow: 2px 4px 4px rgba(0, 0, 0, 0.1);
-    transition: 0.15s;
 }
 
 .content .content-items img {
@@ -131,4 +130,5 @@ a[href="./index.html"] {
 
 .content .content-items a:hover {
     opacity: 0.8;
+    transform: scale(1.06);
 }
