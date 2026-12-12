@@ -16,3 +16,25 @@ main {
     background: #fff;
     border-radius: 18px;
 }
+
+.container-generations {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+    margin-top: 20px;
+}
+
+.generations {
+    width: 400px;
+    flex-grow: 1;
+    display: flex;
+    gap: 16px;
+}
+
+.generations img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+}
