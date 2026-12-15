@@ -18,6 +18,10 @@ h1, h2 {
     font-size: 1.8rem;
 }
 
+h3 {
+    font-size: 1.4rem;
+}
+
 header {
     width: 100%;
     padding: 20px 0;

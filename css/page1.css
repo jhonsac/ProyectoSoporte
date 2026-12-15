@@ -8,13 +8,25 @@ main {
     gap: 30px;
 }
 
-.content-1 {
+.content h2 {
+    margin-bottom: 8px;
+}
+
+.content:first-child {
     padding-top: 90px;
 }
 
 .sections-container {
     background: #fff;
     border-radius: 18px;
+    box-shadow: 0 0 4px rgba(0,0,0,0.2);
+}
+
+.img {
+    object-fit: cover;
+    object-position: center;
+    margin-top: 20px;
+    border-radius: 8px;
 }
 
 .container-generations {
@@ -37,4 +49,24 @@ main {
     object-fit: cover;
     object-position: center;
     border-radius: 12px;
+}
+
+.list {
+    margin-top: 10px;
+    padding-left: 40px;
+}
+
+.list li span {
+    font-weight: bold;
+}
+
+.table {
+    background: #2e0083;
+    padding: 3px;
+    border-radius: 12px;
+}
+.table tr th, .table tr td {
+    background: #fff;
+    border-radius: 12px;;
+    padding: 18px;
 }

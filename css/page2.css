@@ -1,3 +1,45 @@
-a[href="page2.html"] {
-    background: #C2A791;
+a[href="./page2.html"] {
+    font-weight: bold;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.content h2 {
+    margin-bottom: 8px;
+}
+
+.content:first-child {
+    padding-top: 90px;
+}
+
+.sections-container {
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 0 4px rgba(0,0,0,0.2);
+}
+
+.container-components {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+    margin-top: 20px;
+}
+
+.components {
+    width: 400px;
+    flex-grow: 1;
+    display: flex;
+    gap: 16px;
+}
+
+.components img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
 }
