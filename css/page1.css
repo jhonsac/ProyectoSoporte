@@ -2,25 +2,19 @@ a[href="./page1.html"] {
     font-weight: bold;
 }
 
-main {
-    display: flex;
-    flex-direction: column;
-    gap: 30px;
-}
 
-.content h2 {
-    margin-bottom: 8px;
-}
-
-.content:first-child {
+.modules:first-child {
     padding-top: 90px;
 }
 
-.img {
+.imgs {
+    width: 200px;
+    height: 150px;
     object-fit: cover;
     object-position: center;
-    margin-top: 20px;
     border-radius: 8px;
+    display:block;
+    margin:auto;
 }
 
 .container-generations {
