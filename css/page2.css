@@ -2,44 +2,44 @@ a[href="./page2.html"] {
     font-weight: bold;
 }
 
-main {
-    display: flex;
-    flex-direction: column;
-    gap: 30px;
-}
+/* Estilos de secciones */
 
-.content h2 {
-    margin-bottom: 8px;
-}
-
-.content:first-child {
+.modules:first-child {
     padding-top: 90px;
 }
 
-.sections-container {
-    background: #fff;
-    border-radius: 18px;
-    box-shadow: 0 0 4px rgba(0,0,0,0.2);
-}
+/* Estilos de lista de componentes internos */
 
-.container-components {
+.list-components {
+    border-radius: 12px;
     display: flex;
     flex-wrap: wrap;
-    gap: 28px;
-    margin-top: 20px;
+    gap: 18px;
 }
 
-.components {
-    width: 400px;
+.list-components .component-items {
+    width: 450px;
     flex-grow: 1;
+    background: #efefef;
+    border: 1px solid #ccc;
+    border-radius: 12px;
     display: flex;
-    gap: 16px;
+    gap: 8px;
+    padding: 8px;
+    align-items: center;
+    z-index: 1;
+    transition: 0.18s;
 }
 
-.components img {
-    width: 180px;
-    height: 180px;
+.list-components .component-items:hover {
+    transform: scale(1.02);
+}
+
+.list-components .component-items img {
+    width: 150px;
+    height: 150px;
     object-fit: cover;
     object-position: center;
     border-radius: 12px;
+    border: 1px solid #ccc;
 }

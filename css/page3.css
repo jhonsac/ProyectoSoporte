@@ -1,3 +1,46 @@
-a[href="page3.html"] {
-    background: #C2A791;
+a[href="./page3.html"] {
+    font-weight: bold;
+}
+
+/* Estilos de secciones */
+
+.modules:first-child {
+    padding-top: 90px;
+}
+
+/*-----------♀3*/
+
+
+.list {
+    border-radius: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.list .items {
+    width: 350px;
+    flex-grow: 1;
+    background: #efefef;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    display: flex;
+    gap: 8px;
+    padding: 8px;
+    align-items: center;
+    z-index: 1;
+    transition: 0.18s;
+}
+
+.list .items:hover {
+    transform: scale(1.02);
+}
+
+.list .items img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+    border: 1px solid #ccc;
 }

@@ -1,3 +1,5 @@
+/* Estilos general */
+
 * {
     margin: 0;
     padding: 0;
@@ -9,18 +11,28 @@ body {
     background: #efefef;
 }
 
-p, a, span {
-    font-size: 1.2rem;
-    text-decoration: none;
+h1 {
+    font-size: 2.6rem;
 }
 
-h1, h2 {
+h2 {
     font-size: 1.8rem;
 }
 
 h3 {
     font-size: 1.4rem;
 }
+
+h4, h5 {
+    font-size: 1.3rem;
+}
+
+p, a, span {
+    font-size: 1.2rem;
+    text-decoration: none;
+}
+
+/* Estilos del Header */
 
 header {
     width: 100%;
@@ -29,6 +41,8 @@ header {
     position: fixed;
     justify-content: center;
     background: #fff;
+    border-bottom: 1px solid #ccc;
+    z-index: 1000;
 }
 
 .menu {
@@ -45,8 +59,43 @@ header {
     opacity: 0.6;
 }
 
+/* Estilos general de secciones y footer */
+
+main { /* Espaciado entre secciones */
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
 .sections-container, .footer-container {
     max-width: 1248px;
     margin: auto;
     padding: 34px;
+}
+
+.modules .sections-container {
+    background: #fff;
+    border-radius: 18px;
+    border: 1px solid #ccc;
+}
+
+.modules h2 {
+    margin-bottom: 30px;
+}
+
+.modules h3, .modules h4, .modules h5, .modules p {
+    margin-bottom: 5px;
+}
+
+.modules .modules-part {
+    margin-bottom: 30px;
+}
+
+.modules .modules-part:last-child {
+    margin-bottom: 0;
+}
+
+.links {
+    font-weight: bold;
+    color: #4071DE;
 }
