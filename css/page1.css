@@ -58,3 +58,9 @@ a[href="./page1.html"] {
     border-radius: 12px;;
     padding: 18px;
 }
+
+@media (max-width: 750px) {
+    .modules:first-child {
+        padding-top: 40px;
+    }
+}

@@ -51,7 +51,7 @@ a[href="./index.html"] {
 .banner .info-container {
     padding: 20px;
     border: 2px solid #fff;
-    border-radius: 100px;
+    border-radius: 18px;
     display: flex;
     gap: 20px;
     align-items: center;
@@ -136,4 +136,10 @@ a[href="./index.html"] {
     height: 400px;
     max-width: 750px;
     border-radius: 18px;
+}
+
+@media (max-width: 750px) {
+    .banner .sections-container {
+        padding-top: 90px
+    }
 }

@@ -8,7 +8,7 @@ a[href="./page2.html"] {
     padding-top: 90px;
 }
 
-/* Estilos de lista de componentes internos */
+/* Estilos listas (cards) */
 
 .list-components {
     border-radius: 12px;
@@ -20,7 +20,7 @@ a[href="./page2.html"] {
 .list-components .component-items {
     width: 450px;
     flex-grow: 1;
-    background: #efefef;
+    background: #f3f3f3;
     border: 1px solid #ccc;
     border-radius: 12px;
     display: flex;
@@ -32,7 +32,7 @@ a[href="./page2.html"] {
 }
 
 .list-components .component-items:hover {
-    transform: scale(1.02);
+    transform: scale(1.04);
 }
 
 .list-components .component-items img {
@@ -42,4 +42,10 @@ a[href="./page2.html"] {
     object-position: center;
     border-radius: 12px;
     border: 1px solid #ccc;
+}
+
+@media (max-width: 750px) {
+    .modules:first-child {
+        padding-top: 40px;
+    }
 }

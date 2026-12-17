@@ -99,3 +99,17 @@ main { /* Espaciado entre secciones */
     font-weight: bold;
     color: #4071DE;
 }
+
+.modules ol, .modules ul {
+    padding-left: 54px;
+}
+
+@media (max-width: 750px) {
+    header {
+        position: relative;
+    }
+    .menu {
+        flex-direction: column;
+        gap: 8px;
+    }
+}

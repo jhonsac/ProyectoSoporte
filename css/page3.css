@@ -8,7 +8,7 @@ a[href="./page3.html"] {
     padding-top: 90px;
 }
 
-/*-----------♀3*/
+/* Estilos listas (cards) */
 
 
 .list {
@@ -21,7 +21,7 @@ a[href="./page3.html"] {
 .list .items {
     width: 350px;
     flex-grow: 1;
-    background: #efefef;
+    background: #f3f3f3;
     border: 1px solid #ccc;
     border-radius: 12px;
     display: flex;
@@ -33,7 +33,7 @@ a[href="./page3.html"] {
 }
 
 .list .items:hover {
-    transform: scale(1.02);
+    transform: scale(1.04);
 }
 
 .list .items img {
@@ -43,4 +43,10 @@ a[href="./page3.html"] {
     object-position: center;
     border-radius: 12px;
     border: 1px solid #ccc;
+}
+
+@media (max-width: 750px) {
+    .modules:first-child {
+        padding-top: 40px;
+    }
 }
